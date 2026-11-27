@@ -1,0 +1,35 @@
+{
+  "author": {
+    "email": "nika.khosiauri3@gmail.com",
+    "name": "Nika Khosiauri"
+  },
+  "description": "A bilingual English and Georgian personal learning assistant that teaches step by step with personalized lessons, quizzes, flashcards, study plans, and review guidance.",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Education",
+    "defaultPrompt": [
+      "Help me learn a new topic with a personalized step-by-step plan.",
+      "Explain this topic at my level and give me a short exercise.",
+      "Quiz me on what I have learned and explain my mistakes."
+    ],
+    "developerName": "Nika Khosiauri",
+    "displayName": "LearnFast \u2014 Personal Learning Assistant",
+    "longDescription": "Learn any subject step by step in English or Georgian. Get explanations at four difficulty levels, personalized learning roadmaps, short lessons, quizzes with feedback, flashcards, study-material summaries, and spaced-repetition review plans.",
+    "shortDescription": "Bilingual personal tutor"
+  },
+  "keywords": [
+    "learning",
+    "tutor",
+    "education",
+    "Georgian",
+    "English",
+    "quizzes",
+    "flashcards",
+    "study"
+  ],
+  "name": "learnfast",
+  "skills": "./skills",
+  "version": "0.1.0"
+}

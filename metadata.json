@@ -1,0 +1,6 @@
+{
+  "name": "LearnFast",
+  "description": "Bilingual English & Georgian personal learning assistant with 4-tier explanations, personalized roadmaps, interactive visual diagrams, study-note transformers, quizzes, and spaced-repetition flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

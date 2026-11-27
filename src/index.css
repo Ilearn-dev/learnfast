@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   Material You Semantic Theme Tokens (Strictly Independent of Light / Dark)
+   ========================================================================== */
+:root,
+:root[data-palette="ocean"] {
+  --lf-ease: cubic-bezier(0.2, 0, 0, 1);
+  --lf-canvas-bg: #f6f9fc;
+  --lf-accent: #0369a1;
+  --lf-accent-hover: #075985;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #0369a1;
+  --lf-accent-soft: #f0f9ff;
+  --lf-accent-soft-hover: #e0f2fe;
+  --lf-accent-soft-text: #0c4a6e;
+  --lf-accent-border: #bae6fd;
+  --lf-accent-ring: #0284c7;
+}
+
+:root.dark,
+:root.dark[data-palette="ocean"] {
+  --lf-canvas-bg: #070c14;
+  --lf-accent: #0284c7;
+  --lf-accent-hover: #0ea5e9;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #38bdf8;
+  --lf-accent-soft: rgba(12, 74, 110, 0.42);
+  --lf-accent-soft-hover: rgba(7, 89, 133, 0.56);
+  --lf-accent-soft-text: #e0f2fe;
+  --lf-accent-border: #075985;
+  --lf-accent-ring: #38bdf8;
+}
+
+:root[data-palette="emerald"] {
+  --lf-canvas-bg: #f5fbf8;
+  --lf-accent: #047857;
+  --lf-accent-hover: #065f46;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #047857;
+  --lf-accent-soft: #ecfdf5;
+  --lf-accent-soft-hover: #d1fae5;
+  --lf-accent-soft-text: #064e3b;
+  --lf-accent-border: #a7f3d0;
+  --lf-accent-ring: #059669;
+}
+
+:root.dark[data-palette="emerald"] {
+  --lf-canvas-bg: #07110d;
+  --lf-accent: #059669;
+  --lf-accent-hover: #10b981;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #34d399;
+  --lf-accent-soft: rgba(6, 78, 59, 0.44);
+  --lf-accent-soft-hover: rgba(6, 95, 70, 0.58);
+  --lf-accent-soft-text: #d1fae5;
+  --lf-accent-border: #065f46;
+  --lf-accent-ring: #34d399;
+}
+
+:root[data-palette="violet"] {
+  --lf-canvas-bg: #f8f7fc;
+  --lf-accent: #6d28d9;
+  --lf-accent-hover: #5b21b6;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #6d28d9;
+  --lf-accent-soft: #f5f3ff;
+  --lf-accent-soft-hover: #ede9fe;
+  --lf-accent-soft-text: #4c1d95;
+  --lf-accent-border: #ddd6fe;
+  --lf-accent-ring: #7c3aed;
+}
+
+:root.dark[data-palette="violet"] {
+  --lf-canvas-bg: #0c0916;
+  --lf-accent: #7c3aed;
+  --lf-accent-hover: #8b5cf6;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #a78bfa;
+  --lf-accent-soft: rgba(76, 29, 149, 0.42);
+  --lf-accent-soft-hover: rgba(91, 33, 182, 0.56);
+  --lf-accent-soft-text: #ede9fe;
+  --lf-accent-border: #5b21b6;
+  --lf-accent-ring: #a78bfa;
+}
+
+:root[data-palette="amber"] {
+  --lf-canvas-bg: #fcf9f4;
+  --lf-accent: #b45309;
+  --lf-accent-hover: #92400e;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #b45309;
+  --lf-accent-soft: #fffbeb;
+  --lf-accent-soft-hover: #fef3c7;
+  --lf-accent-soft-text: #78350f;
+  --lf-accent-border: #fde68a;
+  --lf-accent-ring: #d97706;
+}
+
+:root.dark[data-palette="amber"] {
+  --lf-canvas-bg: #130e07;
+  --lf-accent: #d97706;
+  --lf-accent-hover: #f59e0b;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #fbbf24;
+  --lf-accent-soft: rgba(120, 53, 15, 0.42);
+  --lf-accent-soft-hover: rgba(146, 64, 14, 0.56);
+  --lf-accent-soft-text: #fef3c7;
+  --lf-accent-border: #92400e;
+  --lf-accent-ring: #fbbf24;
+}
+
+:root[data-palette="rose"] {
+  --lf-canvas-bg: #fcf7f8;
+  --lf-accent: #be123c;
+  --lf-accent-hover: #9f1239;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #be123c;
+  --lf-accent-soft: #fff1f2;
+  --lf-accent-soft-hover: #ffe4e6;
+  --lf-accent-soft-text: #881337;
+  --lf-accent-border: #fecdd3;
+  --lf-accent-ring: #e11d48;
+}
+
+:root.dark[data-palette="rose"] {
+  --lf-canvas-bg: #14080d;
+  --lf-accent: #e11d48;
+  --lf-accent-hover: #f43f5e;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #fb7185;
+  --lf-accent-soft: rgba(136, 19, 55, 0.44);
+  --lf-accent-soft-hover: rgba(159, 18, 57, 0.58);
+  --lf-accent-soft-text: #ffe4e6;
+  --lf-accent-border: #9f1239;
+  --lf-accent-ring: #fb7185;
+}
+
+:root[data-palette="slate"] {
+  --lf-canvas-bg: #f8fafc;
+  --lf-accent: #1e293b;
+  --lf-accent-hover: #0f172a;
+  --lf-accent-fg: #ffffff;
+  --lf-accent-text: #334155;
+  --lf-accent-soft: #f1f5f9;
+  --lf-accent-soft-hover: #e2e8f0;
+  --lf-accent-soft-text: #0f172a;
+  --lf-accent-border: #cbd5e1;
+  --lf-accent-ring: #475569;
+}
+
+:root.dark[data-palette="slate"] {
+  --lf-canvas-bg: #080b11;
+  --lf-accent: #e2e8f0;
+  --lf-accent-hover: #f8fafc;
+  --lf-accent-fg: #0f172a;
+  --lf-accent-text: #e2e8f0;
+  --lf-accent-soft: rgba(51, 65, 85, 0.55);
+  --lf-accent-soft-hover: rgba(71, 85, 105, 0.7);
+  --lf-accent-soft-text: #f8fafc;
+  --lf-accent-border: #475569;
+  --lf-accent-ring: #cbd5e1;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', system-ui, -apple-system, sans-serif;
+    scrollbar-gutter: stable;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+@supports (corner-shape: squircle) {
+  .squircle,
+  [class*="rounded-"] {
+    corner-shape: squircle;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Material emphasized deceleration for UI state & workspace glide */
+.lf-ease {
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.lf-smooth-all {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform, width, max-width, flex-basis;
+  transition-duration: 320ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.lf-smooth-surface {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: 240ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Main segments column glide coordinated with Learning Roadmap container-transform */
+.lf-workspace-glide {
+  transition-property: width, flex-basis, padding, margin;
+  transition-duration: 380ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transition-transform,
+  .transition-all,
+  .transition-colors,
+  .lf-smooth-all,
+  .lf-smooth-surface,
+  .lf-workspace-glide {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
